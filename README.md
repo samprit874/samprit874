@@ -2,7 +2,7 @@
 
 # Hi, I'm Samprit Sarkar 👋
 
-**Junior Web Developer · WordPress & Frontend Specialist · Digital Content Creator**
+** Web Developer · WordPress & Frontend Specialist **
 
 📍 Raiganj, West Bengal, India &nbsp;|&nbsp; 💼 Open to Remote, Freelance, Part-Time & Contract Roles
 
